@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Simulasi Katering Pernikahan | Raessa Wedding Organizer</title>
+    <meta name="description"
+        content="Susun simulasi kebutuhan katering berdasarkan jumlah porsi, kategori menu, dan cara penyajian. Angka pada kalkulator adalah simulasi, bukan penawaran resmi Raessa.">
+    <link rel="stylesheet" href="../assets/css/global.css">
+    <script defer src="../assets/js/data/catering-prices.js"></script>
+    <script defer src="../assets/js/main.js"></script>
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+</head>
+
+<body><a class="skip-link" href="#main">Lewati ke konten</a>
+    <header class="site-header">
+        <nav class="nav wrap" aria-label="Navigasi utama">
+            <a class="brand" href="index.html">
+                <div class="nav-logo">
+                    <img src="../assets/images/logo.png" alt="Logo Raessa Wedding Organizer">
+                </div>
+            </a>
+            <button class="menu-toggle" aria-label="Buka navigasi" aria-expanded="false"
+                aria-controls="primary-nav">☰</button>
+            <ul class="nav-links" id="primary-nav">
+                <li><a href="../index.html">Beranda</a></li>
+                <li><a href="../pages/about.html">Tentang Raessa</a></li>
+                <li class="nav-services"><button aria-expanded="false">Layanan</button>
+                    <ul class="service-menu">
+                        <li><a href="wedding-organizer.html">Wedding Organizer</a></li>
+                        <li><a href="decoration.html">Dekorasi</a></li>
+                        <li><a href="makeup.html">Makeup</a></li>
+                        <li><a href="gown-attire.html">Busana Pengantin</a></li>
+                        <li><a href="catering.html">Katering</a></li>
+                    </ul>
+                </li>
+                <li><a href="../pages/portfolio.html">Galeri Inspirasi</a></li>
+                <li><a href="../pages/testimonials.html">Testimoni</a></li>
+                <li><a href="../pages/contact.html">Kontak</a></li>
+                <li><a class="plan-link" href="wedding-organizer.html#planner">Susun Rencana Pernikahan ↗</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main id="main">
+        <section class="page-hero">
+            <div class="wrap hero-grid">
+                <div><span class="eyebrow">Katering · simulasi interaktif</span>
+                    <h1>Jamuan yang menyambut,<br>kenangan yang tinggal.</h1>
+                    <p class="lead">Atur jumlah porsi, pilihan menu, dan cara penyajian untuk melihat gambaran simulasi kebutuhan jamuan Anda.</p>
+                    <p class="small">Angka dan kategori dalam kalkulator ini merupakan data simulasi untuk demonstrasi, bukan harga atau paket resmi Raessa.</p><a class="btn" href="#estimator">Coba Simulasi ↓</a>
+                </div><img class="page-image" src="../assets/images/cataering.jpg"
+                    alt="Penataan meja jamuan dengan detail elegan sebagai inspirasi suasana pernikahan." fetchpriority="high">
+            </div>
+        </section>
+        <section class="section-tight">
+            <div class="wrap"><span class="eyebrow">Pilihan menu simulasi</span>
+                <h2>Tiga pilihan untuk mulai berdiskusi.</h2>
+                <p class="lead">Kategori Esensial, Signature, dan Premium pada kalkulator ini hanya digunakan untuk simulasi. Pilihan menu, cara penyajian, dan ketersediaan layanan harus dikonfirmasi sebelum menjadi penawaran resmi.</p>
+            </div>
+        </section>
+        <section class="section muted-bg" id="estimator">
+            <div class="wrap">
+                <div class="calculator-layout">
+                    <form class="form-panel" data-catering><span class="eyebrow">Atur simulasi</span>
+                        <h2>Susun gambaran kebutuhan.</h2>
+                        <div class="field"><label>Pilihan jumlah porsi</label>
+                            <div class="preset-row"><button type="button" data-quantity="250" aria-pressed="false">250
+                                    porsi</button><button type="button" data-quantity="500" aria-pressed="true">500
+                                    porsi</button><button type="button" data-quantity="1000"
+                                    aria-pressed="false">1.000 porsi</button></div>
+                        </div>
+                        <div class="form-grid" style="margin-top:18px">
+                            <div class="field"><label for="quantity">Jumlah porsi</label><input id="quantity"
+                                    name="quantity" type="number" min="1" max="100000" step="1" value="500"
+                                    required><span class="small">Jumlah minimum pada simulasi ini adalah 250 porsi.</span></div>
+                            <div class="field"><label for="menu">Kategori menu</label><select id="menu" name="menu">
+                                    <option value="essential">Menu Esensial</option>
+                                    <option value="signature">Menu Signature</option>
+                                    <option value="premium" selected>Menu Premium</option>
+                                </select></div>
+                            <div class="field"><label for="service">Cara penyajian</label><select id="service"
+                                    name="service">
+                                    <option value="buffet" selected>Prasmanan</option>
+                                    <option value="served">Sajian per orang</option>
+                                </select></div>
+                            <div class="field"><label for="event-date">Tanggal acara</label><input type="date"
+                                    id="event-date" name="date"></div>
+                            <div class="field full"><label for="event-location">Lokasi acara</label><input type="text"
+                                    id="event-location" name="location" maxlength="120"
+                                    placeholder="Kota atau area tempat acara"></div>
+                            <div class="field full"><label for="catering-notes">Kebutuhan tambahan</label><textarea
+                                    id="catering-notes" name="notes" maxlength="500"
+                                    placeholder="Catatan kebutuhan diet, alergi, atau penyajian"></textarea></div>
+                        </div>
+                        <div class="actions"><button class="btn secondary" type="reset">Atur Ulang Simulasi</button><button
+                                class="btn" type="button" data-catering-copy>Salin Ringkasan</button></div>
+                    </form>
+                    <aside class="summary-panel" aria-live="polite"><span class="eyebrow">Hasil simulasi</span>
+                        <h3>Rincian simulasi</h3>
+                        <div id="catering-summary"></div>
+                        <div class="notice"><strong>Perhitungan belum lengkap:</strong> Hasil ini belum mencakup seluruh biaya. Biaya perlengkapan, tenaga layanan, pengiriman, penataan, pajak, dan biaya lain yang belum diketahui masih perlu dikonfirmasi. Komponen yang belum diketahui tidak dihitung sebagai nol.</div><button class="btn" type="button" data-catering-whatsapp>Minta penawaran via WhatsApp</button>
+                        <p class="small">Simulasi ini tidak mengirim permintaan penawaran. Jumlah porsi juga tidak otomatis menunjukkan jumlah tamu yang hadir.</p>
+                    </aside>
+                </div>
+            </div>
+        </section>
+        <section class="section">
+            <div class="wrap split">
+                <div><span class="eyebrow">Sebelum meminta penawaran</span>
+                    <h2>Pastikan detail penting sebelum membuat keputusan.</h2>
+                    <p class="lead">Pastikan pilihan menu, jumlah minimum pemesanan, layanan yang termasuk, akses lokasi, pengiriman, perlengkapan, tenaga layanan, pajak, serta kebutuhan diet dibicarakan dengan penyedia layanan.</p>
+                </div>
+                <div><a class="btn secondary" href="wedding-organizer.html#planner">Buka Wedding Planner</a>
+                    <p><a class="text-link" href="decoration.html">Inspirasi Dekorasi →</a></p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="wrap footer-grid">
+            <div>
+                <a class="brand" href="index.html">
+                    <div class="nav-logo">
+                        <img src="../assets/images/logo.png" alt="Logo Raessa Wedding Organizer">
+                    </div>
+                </a>
+            </div>
+            <div>
+                <h3>Jelajahi</h3>
+                <ul class="footer-links">
+                    <li><a href="../pages/about.html">Tentang Raessa</a></li>
+                    <li><a href="../pages/portfolio.html">Galeri Inspirasi</a></li>
+                    <li><a href="../pages/contact.html">Kontak</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Layanan</h3>
+                <ul class="footer-links">
+                    <li><a href="wedding-organizer.html">Wedding Organizer</a></li>
+                    <li><a href="decoration.html">Dekorasi</a></li>
+                    <li><a href="makeup.html">Makeup</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="wrap footer-bottom"><span>© Raessa Wedding Organizer · Merangkai rencana, merayakan cerita.</span><a
+                href="../index.html">Kembali ke Beranda</a></div>
+    </footer>
+    <div class="toast" role="status" aria-live="polite"></div>
+</body>
+
+</html>
