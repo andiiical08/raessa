@@ -1,0 +1,29 @@
+/* Katalog layanan - memakai variabel palet global.css */
+.cat-tabs{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 12px;margin-top:8px;scroll-snap-type:x proximity}
+.cat-tab{flex:none;scroll-snap-align:start;min-height:44px;padding:8px 18px;border:1px solid var(--line);border-radius:99px;background:var(--paper);color:var(--ink);font:inherit;cursor:pointer;transition:background .2s,color .2s}
+.cat-tab[aria-selected=true]{background:var(--wine);border-color:var(--wine);color:var(--ivory)}
+.cat-grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));margin-top:6px}
+.cat-card{display:flex;flex-direction:column;gap:10px;padding:22px;border:1px solid var(--line);border-radius:12px;background:var(--paper);transition:box-shadow .2s,transform .2s}
+.cat-card:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
+.cat-card h3{font:600 1.5rem/1.15 var(--serif);margin:0;color:var(--wine-deep)}
+.cat-price{margin:0;font:600 1.35rem var(--serif);color:var(--wine)}
+.cat-card details{border-top:1px solid var(--line);padding-top:10px}
+.cat-card summary{cursor:pointer;min-height:32px;font-weight:500;color:var(--wine)}
+.cat-inc{margin:10px 0 0;padding:0;list-style:none;font-size:.92rem;color:var(--muted)}
+.cat-inc li{padding:5px 0 5px 16px;position:relative}
+.cat-inc li::before{content:"";position:absolute;left:0;top:13px;width:6px;height:6px;border-radius:50%;background:var(--champagne)}
+.cat-inc b{display:block;color:var(--ink);font-weight:500}
+.cat-notes{margin:0;padding-left:18px;font-size:.85rem;color:var(--muted)}
+.cat-card .btn{margin-top:auto}
+.cat-sub{font:600 1.3rem var(--serif);color:var(--wine-deep);margin:26px 0 8px}
+.cat-rows{list-style:none;margin:0;padding:0;border:1px solid var(--line);border-radius:12px;background:var(--paper)}
+.cat-rows li{display:flex;justify-content:space-between;gap:12px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.cat-rows li:last-child{border:0}
+.cat-rows b{font-weight:600;color:var(--wine);text-align:right}
+.cat-terms{margin-top:36px;padding:22px;border-radius:12px;background:var(--sage)}
+.cat-terms h3{font:600 1.3rem var(--serif);margin:0 0 8px}
+.cat-terms ul{margin:0;padding-left:20px;color:var(--ink)}
+.cat-terms li{margin:6px 0}
+.cat-empty{padding:28px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:12px}
+.cat-tab:focus-visible,.cat-card :focus-visible{outline:2px solid var(--wine);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.cat-card,.cat-tab{transition:none}.cat-card:hover{transform:none}}

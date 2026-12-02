@@ -1,0 +1,798 @@
+{
+  "vendor": "Raessa Wedding Organizer",
+  "whatsapp": "085173271242",
+  "instagram": "raessa_weddingorganizer",
+  "terms": [
+    "Pengantin menyiapkan alas kaki sendiri, lokasi make-up disediakan oleh pengantin (jika diluar hotel). Jika akad beda hari dgn resepsi, maka akan ada biaya transportasi tambahan.",
+    "Paket Bronze dan Silver memberikan 1x ganti pakaian resepsi. Paket Gold dan Platinum memberikan 2x ganti pakaian resepsi. Jika mempelai pria ingin menggunakan seragam dinas, maka itu sudah termasuk baju resepsi pria.",
+    "Pengerjaan editing dan printing 2-4 minggu. Photo akan diantar kerumah pengantin. Videographer untuk video diluar cinematic terpisah.",
+    "Bisa menambah menu atau jumlah porsi dengan biaya terpisah. Prasmanan mulai dari 65k, food stall 25k.",
+    "Request warna/tema/model dekorasi tidak dapat berubah sejak H-30.",
+    "Pengantin dapat merekomendasikan tempat yang sesuai dengan standart paket yang dipilih.",
+    "Souvenirs dilengkapi dengan label nama mempelai / ucapan terima kasih sehingga siap langsung dibagikan.",
+    "Mempelai dapat request genre dan membuat catatan lagu favorite yang ingin dimainkan saat acara."
+  ],
+  "categories": [
+    {
+      "id": "prewed-service",
+      "name": "Prewed Service",
+      "items": [
+        {
+          "id": "prewed-6500k",
+          "name": "Paket Prewed Rp 6.500.000",
+          "type": "package",
+          "price_text": "Rp 6.500.000",
+          "price_min": 6500000,
+          "unit": "paket",
+          "capacity": "3-4 Hours, 2 Locations",
+          "inclusions": [
+            "1 Pendamping Couple saat Prewed",
+            "Dekor Prewed (2-3 meter)",
+            "Make-Up for Couple",
+            "1 Busana Couple (Wedding Dress / Adat)",
+            "1 Casual Outfit",
+            "Unlimited Photo",
+            "Photo Edited",
+            "Teaser Short Video (30-90 dtk)",
+            "2 Locations",
+            "Softfile Photo Only",
+            "3-4 Hours"
+          ],
+          "notes": []
+        },
+        {
+          "id": "prewed-2500k",
+          "name": "Paket Prewed Rp 2.500.000",
+          "type": "package",
+          "price_text": "Rp 2.500.000",
+          "price_min": 2500000,
+          "unit": "paket",
+          "capacity": "2-3 Hours, 1 Location",
+          "inclusions": [
+            "1 Pendamping Couple saat Prewed",
+            "Make-Up for Couple",
+            "2 Casual Outfit",
+            "Unlimited Photo",
+            "Photo Edited",
+            "1 Location",
+            "Softfile Photo Only",
+            "2-3 Hours"
+          ],
+          "notes": []
+        },
+        {
+          "id": "prewed-add-hijabdo",
+          "name": "Additional Prewed: Hijabdo",
+          "type": "addon",
+          "price_text": "Rp 50.000",
+          "price_min": 50000,
+          "unit": "item",
+          "capacity": "",
+          "inclusions": ["Hijabdo"],
+          "notes": []
+        },
+        {
+          "id": "prewed-add-hairdo",
+          "name": "Additional Prewed: Hairdo",
+          "type": "addon",
+          "price_text": "Rp 300.000 – Rp 800.000",
+          "price_min": 300000,
+          "unit": "item",
+          "capacity": "",
+          "inclusions": ["Hairdo"],
+          "notes": []
+        },
+        {
+          "id": "prewed-add-overtime",
+          "name": "Additional Prewed: Overtime",
+          "type": "addon",
+          "price_text": "Rp 200.000 / jam",
+          "price_min": 200000,
+          "unit": "hour",
+          "capacity": "",
+          "inclusions": ["Overtime"],
+          "notes": []
+        },
+        {
+          "id": "prewed-add-look",
+          "name": "Additional Prewed: Look",
+          "type": "addon",
+          "price_text": "Rp 200.000 – Rp 1.000.000 / look",
+          "price_min": 200000,
+          "unit": "look",
+          "capacity": "",
+          "inclusions": ["Additional Look"],
+          "notes": []
+        },
+        {
+          "id": "prewed-add-transport",
+          "name": "Additional Prewed: Transport",
+          "type": "addon",
+          "price_text": "Rp 100.000 – Rp 1.000.000 / trip",
+          "price_min": 100000,
+          "unit": "trip",
+          "capacity": "",
+          "inclusions": ["Transport"],
+          "notes": []
+        },
+        {
+          "id": "prewed-add-teaser",
+          "name": "Additional Prewed: Teaser Short Video",
+          "type": "addon",
+          "price_text": "Rp 700.000 / video",
+          "price_min": 700000,
+          "unit": "video",
+          "capacity": "",
+          "inclusions": ["Teaser Short Video"],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "id": "siraman-lamaran-mappaci",
+      "name": "Siraman, Lamaran, & Mappaci Package",
+      "items": [
+        {
+          "id": "siraman",
+          "name": "Siraman",
+          "type": "package",
+          "price_text": "Rp 4.500.000",
+          "price_min": 4500000,
+          "unit": "paket",
+          "capacity": "",
+          "inclusions": [
+            "Make-up siraman",
+            "Melati segar",
+            "Baju Siraman",
+            "Peralatan Siraman",
+            "Dekorasi"
+          ],
+          "notes": []
+        },
+        {
+          "id": "lamaran",
+          "name": "Lamaran",
+          "type": "package",
+          "price_text": "Rp 3.000.000",
+          "price_min": 3000000,
+          "unit": "paket",
+          "capacity": "",
+          "inclusions": [
+            "Make-up Lamaran",
+            "Hiasan Hantaran 6 Set",
+            "Dekorasi Lamaran",
+            "Ring Box"
+          ],
+          "notes": []
+        },
+        {
+          "id": "mappaci",
+          "name": "Mappaci",
+          "type": "package",
+          "price_text": "Rp 4.900.000",
+          "price_min": 4900000,
+          "unit": "paket",
+          "capacity": "",
+          "inclusions": [
+            "Make-up Mappaci",
+            "Baju Bugis",
+            "Peralatan Paccing",
+            "Dekorasi Bugis",
+            "Soft file Photo"
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "id": "akad-dan-resepsi",
+      "name": "Akad Nikah & Resepsi",
+      "items": [
+        {
+          "id": "akad-nikah-1",
+          "name": "Akad Nikah 1",
+          "type": "package",
+          "price_text": "Rp 4.000.000",
+          "price_min": 4000000,
+          "unit": "paket",
+          "capacity": "",
+          "inclusions": [
+            "Make-up Pengantin",
+            "Make-up Besan 2",
+            "Melati segar",
+            "Mahkota/Siger",
+            "Kebaya Putih",
+            "Beskap Putih",
+            "Kotak Cincin",
+            "Henna + Fake Nails",
+            "Fresh Bouquet"
+          ],
+          "notes": []
+        },
+        {
+          "id": "akad-nikah-2",
+          "name": "Akad Nikah 2",
+          "type": "package",
+          "price_text": "Rp 7.000.000",
+          "price_min": 7000000,
+          "unit": "paket",
+          "capacity": "",
+          "inclusions": [
+            "Make-up Pengantin",
+            "Melati segar",
+            "Mahkota/Siger",
+            "Make-up Besan 2",
+            "Kebaya Akad Putih",
+            "Beskap Putih",
+            "Kotak Cincin",
+            "Henna + Fake Nails",
+            "Fresh Bouquet",
+            "Hias Seserahan 6 set",
+            "Dekorasi Akad"
+          ],
+          "notes": []
+        },
+        {
+          "id": "resepsi-1",
+          "name": "Resepsi 1",
+          "type": "package",
+          "price_text": "Rp 8.000.000",
+          "price_min": 8000000,
+          "unit": "paket",
+          "capacity": "",
+          "inclusions": [
+            "Make-up Pengantin",
+            "Melati segar",
+            "Mahkota/Siger",
+            "Retouch Resepsi",
+            "Make-up Besan 2",
+            "Baju Akad Sepasang",
+            "Baju Resepsi Sepasang",
+            "Kotak Cincin",
+            "Henna + Fake Nails",
+            "Hias Seserahan 6",
+            "Fresh Bouquet"
+          ],
+          "notes": []
+        },
+        {
+          "id": "resepsi-2",
+          "name": "Resepsi 2",
+          "type": "package",
+          "price_text": "Rp 30.000.000",
+          "price_min": 30000000,
+          "unit": "paket",
+          "capacity": "",
+          "inclusions": [
+            "Make-up",
+            "Melati segar",
+            "Mahkota/Siger",
+            "Retouch Resepsi",
+            "Make-up Besan 2",
+            "Baju Akad Sepasang",
+            "Baju Resepsi Sepasang",
+            "Kotak Cincin",
+            "Henna & Fake Nails",
+            "Hias Seserahan 6 set",
+            "Fresh Bouquet",
+            "Backdrop Akad",
+            "Dekorasi Resepsi & Pergola",
+            "Dekorasi Booth",
+            "Photography Cetak 1 album & Video Cinematic",
+            "Entertainment Band",
+            "MC"
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "id": "one-day-service",
+      "name": "One Day Service",
+      "items": [
+        {
+          "id": "one-day-service",
+          "name": "One day service",
+          "type": "package",
+          "price_text": "Mulai dari Rp 5.500.000",
+          "price_min": 5500000,
+          "unit": "paket",
+          "capacity": "1 Hari (Hari H)",
+          "inclusions": [
+            "Pendamping Pengantin Pria",
+            "Pendamping Pengantin Wanita",
+            "Morning call keluarga",
+            "Follow-up vendor",
+            "Review kelengkapan persiapan acara, dan konsep",
+            "Technical Meeting Vendor, Catin, Keluarga",
+            "Rundown hari H",
+            "Monitor Geladi",
+            "Koordinasi, mediasi, & reminder lewat WA group, sekaligus pelaporan progress",
+            "Entertainment (Flashmoob, confetti popper)",
+            "Skrip (Izin nikah, Ijab Qobul, Sambutan, dll)"
+          ],
+          "notes": ["Harga mulai dari Rp 5.500.000,-"]
+        }
+      ]
+    },
+    {
+      "id": "supplementary-service",
+      "name": "Supplementary Service",
+      "items": [
+        {
+          "id": "supp-baju-akad-pr",
+          "name": "Baju pengantin akad perempuan",
+          "type": "ala_carte",
+          "price_text": "Rp 1.500.000",
+          "price_min": 1500000,
+          "unit": "item",
+          "capacity": "",
+          "inclusions": ["Busana & Adat"],
+          "notes": []
+        },
+        {
+          "id": "supp-baju-akad-lk",
+          "name": "Baju pengantin akad laki-laki",
+          "type": "ala_carte",
+          "price_text": "Rp 1.000.000",
+          "price_min": 1000000,
+          "unit": "item",
+          "capacity": "",
+          "inclusions": ["Busana & Adat"],
+          "notes": []
+        },
+        {
+          "id": "supp-baju-resepsi-adat",
+          "name": "Baju pengantin gaun/resepsi/adat",
+          "type": "ala_carte",
+          "price_text": "Rp 2.500.000 – Rp 5.000.000",
+          "price_min": 2500000,
+          "unit": "item",
+          "capacity": "",
+          "inclusions": ["Busana & Adat"],
+          "notes": []
+        },
+        {
+          "id": "supp-henna-art",
+          "name": "Henna Art",
+          "type": "ala_carte",
+          "price_text": "Rp 300.000 – Rp 500.000",
+          "price_min": 300000,
+          "unit": "item",
+          "capacity": "",
+          "inclusions": ["Make-up & Henna"],
+          "notes": []
+        },
+        {
+          "id": "supp-mua-casual",
+          "name": "Make up casual",
+          "type": "ala_carte",
+          "price_text": "Rp 300.000 / orang",
+          "price_min": 300000,
+          "unit": "orang",
+          "capacity": "",
+          "inclusions": ["Make-up & Henna"],
+          "notes": []
+        },
+        {
+          "id": "supp-mua-graduation",
+          "name": "Make up graduation",
+          "type": "ala_carte",
+          "price_text": "Rp 400.000 / orang",
+          "price_min": 400000,
+          "unit": "orang",
+          "capacity": "",
+          "inclusions": ["Make-up & Henna"],
+          "notes": []
+        },
+        {
+          "id": "supp-mua-party",
+          "name": "Make up party",
+          "type": "ala_carte",
+          "price_text": "Rp 300.000 / orang",
+          "price_min": 300000,
+          "unit": "orang",
+          "capacity": "",
+          "inclusions": ["Make-up & Henna"],
+          "notes": []
+        },
+        {
+          "id": "supp-mua-promotion",
+          "name": "Make up promotion",
+          "type": "ala_carte",
+          "price_text": "Rp 500.000 / orang",
+          "price_min": 500000,
+          "unit": "orang",
+          "capacity": "",
+          "inclusions": ["Make-up & Henna"],
+          "notes": []
+        },
+        {
+          "id": "supp-mua-fashionshow",
+          "name": "Make up fashion show, event, etc",
+          "type": "ala_carte",
+          "price_text": "Rp 800.000 / orang",
+          "price_min": 800000,
+          "unit": "orang",
+          "capacity": "",
+          "inclusions": ["Make-up & Henna"],
+          "notes": []
+        },
+        {
+          "id": "supp-mua-wedding",
+          "name": "Make up wedding",
+          "type": "ala_carte",
+          "price_text": "Rp 3.000.000 / orang",
+          "price_min": 3000000,
+          "unit": "orang",
+          "capacity": "",
+          "inclusions": ["Make-up & Henna"],
+          "notes": []
+        },
+        {
+          "id": "supp-mua-anak",
+          "name": "Make up anak-anak",
+          "type": "ala_carte",
+          "price_text": "Rp 200.000 / orang",
+          "price_min": 200000,
+          "unit": "orang",
+          "capacity": "",
+          "inclusions": ["Make-up & Henna"],
+          "notes": []
+        },
+        {
+          "id": "supp-mua-adat",
+          "name": "Make up adat",
+          "type": "ala_carte",
+          "price_text": "Rp 1.000.000 – Rp 4.000.000 / orang",
+          "price_min": 1000000,
+          "unit": "orang",
+          "capacity": "",
+          "inclusions": ["Make-up & Henna"],
+          "notes": []
+        },
+        {
+          "id": "supp-baju-adat-dewasa",
+          "name": "Baju adat dewasa",
+          "type": "ala_carte",
+          "price_text": "Rp 250.000 / set",
+          "price_min": 250000,
+          "unit": "set",
+          "capacity": "",
+          "inclusions": ["Busana & Adat"],
+          "notes": []
+        },
+        {
+          "id": "supp-baju-adat-anak",
+          "name": "Baju adat anak",
+          "type": "ala_carte",
+          "price_text": "Rp 100.000 / set",
+          "price_min": 100000,
+          "unit": "set",
+          "capacity": "",
+          "inclusions": ["Busana & Adat"],
+          "notes": []
+        },
+        {
+          "id": "supp-kotak-uang",
+          "name": "Kotak uang",
+          "type": "ala_carte",
+          "price_text": "Rp 150.000 / pcs",
+          "price_min": 150000,
+          "unit": "pcs",
+          "capacity": "",
+          "inclusions": ["Perlengkapan & Dekorasi Satuan"],
+          "notes": []
+        },
+        {
+          "id": "supp-kotak-hantaran",
+          "name": "Kotak hantaran akrilik",
+          "type": "ala_carte",
+          "price_text": "Rp 75.000 / pcs",
+          "price_min": 75000,
+          "unit": "pcs",
+          "capacity": "",
+          "inclusions": ["Perlengkapan & Dekorasi Satuan"],
+          "notes": []
+        },
+        {
+          "id": "supp-dekor-aqiqah",
+          "name": "Dekorasi aqiqah",
+          "type": "ala_carte",
+          "price_text": "Rp 1.500.000 / set",
+          "price_min": 1500000,
+          "unit": "set",
+          "capacity": "",
+          "inclusions": ["Perlengkapan & Dekorasi Satuan"],
+          "notes": []
+        },
+        {
+          "id": "supp-dekor-akad-4m",
+          "name": "Dekorasi akad nikah (4 meter)",
+          "type": "ala_carte",
+          "price_text": "Rp 3.500.000 / set",
+          "price_min": 3500000,
+          "unit": "set",
+          "capacity": "4 meter",
+          "inclusions": ["Perlengkapan & Dekorasi Satuan"],
+          "notes": []
+        },
+        {
+          "id": "supp-dekor-resepsi-std-4m",
+          "name": "Dekor resepsi standart (4 meter)",
+          "type": "ala_carte",
+          "price_text": "Rp 5.500.000 / set",
+          "price_min": 5500000,
+          "unit": "set",
+          "capacity": "4 meter",
+          "inclusions": ["Perlengkapan & Dekorasi Satuan"],
+          "notes": []
+        },
+        {
+          "id": "supp-dekor-resepsi-std-6m",
+          "name": "Dekor resepsi standart (6 meter)",
+          "type": "ala_carte",
+          "price_text": "Rp 7.500.000 / set",
+          "price_min": 7500000,
+          "unit": "set",
+          "capacity": "6 meter",
+          "inclusions": ["Perlengkapan & Dekorasi Satuan"],
+          "notes": []
+        },
+        {
+          "id": "supp-dekor-resepsi-std-8m",
+          "name": "Dekor resepsi standart (8 meter)",
+          "type": "ala_carte",
+          "price_text": "Rp 9.500.000 / set",
+          "price_min": 9500000,
+          "unit": "set",
+          "capacity": "8 meter",
+          "inclusions": ["Perlengkapan & Dekorasi Satuan"],
+          "notes": []
+        },
+        {
+          "id": "supp-dekor-resepsi-prm-4m",
+          "name": "Dekor resepsi premium (4 meter)",
+          "type": "ala_carte",
+          "price_text": "Rp 7.500.000 / set",
+          "price_min": 7500000,
+          "unit": "set",
+          "capacity": "4 meter",
+          "inclusions": ["Perlengkapan & Dekorasi Satuan"],
+          "notes": []
+        },
+        {
+          "id": "supp-dekor-resepsi-prm-6m",
+          "name": "Dekor resepsi premium (6 meter)",
+          "type": "ala_carte",
+          "price_text": "Rp 9.500.000 / set",
+          "price_min": 9500000,
+          "unit": "set",
+          "capacity": "6 meter",
+          "inclusions": ["Perlengkapan & Dekorasi Satuan"],
+          "notes": []
+        },
+        {
+          "id": "supp-dekor-resepsi-prm-8m",
+          "name": "Dekor resepsi premium (8 meter)",
+          "type": "ala_carte",
+          "price_text": "Rp 11.000.000 – Rp 25.000.000 / set",
+          "price_min": 11000000,
+          "unit": "set",
+          "capacity": "8 meter",
+          "inclusions": ["Perlengkapan & Dekorasi Satuan"],
+          "notes": []
+        },
+        {
+          "id": "supp-tenda-set",
+          "name": "Tenda set",
+          "type": "ala_carte",
+          "price_text": "Rp 800.000 – Rp 1.250.000 / set",
+          "price_min": 800000,
+          "unit": "set",
+          "capacity": "",
+          "inclusions": ["Perlengkapan & Dekorasi Satuan"],
+          "notes": []
+        },
+        {
+          "id": "supp-kursi-set",
+          "name": "Kursi set",
+          "type": "ala_carte",
+          "price_text": "Rp 10.000 / set",
+          "price_min": 10000,
+          "unit": "set",
+          "capacity": "",
+          "inclusions": ["Perlengkapan & Dekorasi Satuan"],
+          "notes": []
+        },
+        {
+          "id": "supp-meja-set",
+          "name": "Meja set",
+          "type": "ala_carte",
+          "price_text": "Rp 80.000 / set",
+          "price_min": 80000,
+          "unit": "set",
+          "capacity": "",
+          "inclusions": ["Perlengkapan & Dekorasi Satuan"],
+          "notes": []
+        },
+        {
+          "id": "supp-sidedish",
+          "name": "Sidedish (tempat lauk prasmanan)",
+          "type": "ala_carte",
+          "price_text": "Rp 80.000 / set",
+          "price_min": 80000,
+          "unit": "set",
+          "capacity": "",
+          "inclusions": ["Perlengkapan & Dekorasi Satuan"],
+          "notes": []
+        },
+        {
+          "id": "supp-photo-pkg",
+          "name": "Photo package",
+          "type": "ala_carte",
+          "price_text": "Mulai dari Rp 2.500.000",
+          "price_min": 2500000,
+          "unit": "paket",
+          "capacity": "",
+          "inclusions": ["Foto & Video Satuan"],
+          "notes": []
+        },
+        {
+          "id": "supp-photo-100pics",
+          "name": "Photo 100 pics (durasi 4 jam)",
+          "type": "ala_carte",
+          "price_text": "Rp 1.800.000",
+          "price_min": 1800000,
+          "unit": "paket",
+          "capacity": "4 jam, 100 pics",
+          "inclusions": ["Foto & Video Satuan"],
+          "notes": []
+        },
+        {
+          "id": "supp-video-shoot",
+          "name": "Video shoot",
+          "type": "ala_carte",
+          "price_text": "Rp 2.700.000",
+          "price_min": 2700000,
+          "unit": "paket",
+          "capacity": "",
+          "inclusions": ["Foto & Video Satuan"],
+          "notes": []
+        },
+        {
+          "id": "supp-prewed-inout",
+          "name": "Prewed indoor/outdoor",
+          "type": "ala_carte",
+          "price_text": "Mulai dari Rp 1.800.000",
+          "price_min": 1800000,
+          "unit": "paket",
+          "capacity": "",
+          "inclusions": ["Foto & Video Satuan"],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "id": "wedding-services-organizer-package",
+      "name": "Wedding Services & Organizer Package",
+      "items": [
+        {
+          "id": "wo-bronze",
+          "name": "Bronze",
+          "type": "all_in_package",
+          "price_text": "Rp 55.000.000",
+          "price_min": 55000000,
+          "unit": "paket",
+          "capacity": "100 invitations / 200 guests",
+          "inclusions": [
+            "Akad/Pemberkatan: Make-up akad nikah, Melati segar, Baju akad pria, Baju akad perempuan, Mahkota/Siger, Nail & Henna Art",
+            "Resepsi: Retouch Make-up, Baju resepsi pria dan perempuan (1x ganti pakaian resepsi)",
+            "Documentation: Cetak photo 4R sebanyak 100 lembar, cetak photo 10R sebanyak 2 lembar, 1 album standart, pengambilan gambar maksimal sampai jam 15:00 WITA, soft file photo via flashdisk 16 GB",
+            "Catering 200 packs (5 main course): Nasi putih; Pilihan Ayam 200 packs (laos, kungpao, saos asam manis, mentega, kecap, rica-rica, kremes, singkawang, woku); Pilihan Daging 200 packs (Sambel goreng daging, bistik, lada hitam, cabe kering mentega, melby tabur wijen); Pilihan sup 200 packs (Kimlo, Tekwan, Asparagus, corn cream soup); Pilihan Sayur 200 packs (Aneka Mie, Tumisan); Air kemasan mineral + Syrup, Kerupuk, Puding & Buah Potong 200 packs",
+            "Decoration: Dekorasi resepsi standar Bronze, mini photobooth standart Bronze, jalan masuk pengantin standar Bronze, 1 kotak uang, 100 kursi/menyesuaikan venue, 5 meja bundar",
+            "Comfortable Venue: Gedung serbaguna terdekat dengan kediaman mempelai",
+            "Wedding Organizer: 4 org standby selama acara berjalan, termasuk 1 org untuk damping pengantin perempuan, 1 org pendamping pengantin pria",
+            "Proffessional MC: 1 org Master of Ceremony Professional yg akan memandu rapat akhir/geladi bersih, dan memandu awal hingga akhir hari acara",
+            "Entertainment (Accoustic Band, etc): Accoustic Music (1 penyanyi, gitar, drum, bass, SPD), Tiktok dance/tarian lainnya sebagai penghibur yg dituntun oleh WO, Game seru oleh MC untuk tamu"
+          ],
+          "notes": [
+            "Sudah include panitia teknis",
+            "Tinggal terima beres",
+            "Pengantin dan keluarga bisa fokus menikmati acara",
+            "Banyak pilihan venue",
+            "Bisa request menu catering",
+            "Harga diatas masih harga Nego"
+          ]
+        },
+        {
+          "id": "wo-silver",
+          "name": "Silver",
+          "type": "all_in_package",
+          "price_text": "Rp 70.000.000",
+          "price_min": 70000000,
+          "unit": "paket",
+          "capacity": "200 invitations / 400 guests",
+          "inclusions": [
+            "Akad/Pemberkatan: Make-up akad nikah, Melati segar, Baju akad pria, Baju akad perempuan, Mahkota/Siger, Nail & Henna Art",
+            "Resepsi: Retouch Make-up, Baju resepsi pria dan perempuan (1x ganti pakaian resepsi)",
+            "Documentation: 1 Photo Book (40 hal 200 photo), pengambilan gambar seluruh rangkaian acara, & All soft file photo via Flashdisk",
+            "Catering 400 packs (5 main course): Nasi putih; Pilihan Ayam 400 packs (laos, kungpao, saos asam manis, mentega, kecap, rica-rica, kremes, singkawang, woku); Pilihan Daging 400 packs (Sambel goreng daging, bistik, lada hitam, cabe kering mentega, melby tabur wijen); Pilihan sup 400 packs (Kimlo, Tekwan, Asparagus, corn cream soup); Pilihan sayur 400 packs (Aneka Mie, Tumisan); Air kemasan mineral + Syrup, Kerupuk, Puding & Buah Potong 400 packs",
+            "Decoration: Dekorasi resepsi standar silver, mini photobooth standart silver, jalan masuk pengantin standar silver, 2 kotak uang, 100 kursi/menyesuaikan venue, 10 meja bundar",
+            "Comfortable Venue: Gedung serbaguna/hotel terdekat dengan kediaman mempelai",
+            "Wedding Organizer: 6 org standby selama acara berjalan, termasuk 1 org untuk damping pengantin perempuan, 1 org pendamping pengantin pria",
+            "Proffessional MC: 1 org Master of Ceremony Professional yg akan memandu rapat akhir/geladi bersih, dan memandu awal hingga akhir hari acara",
+            "Souvenirs (free 200 pcs): Pilihan buah tangan : Tumblr, Mini parfume, Parfume Mobil/Ruangan Gantung, Handsanitizer",
+            "Entertainment (Accoustic Band, etc): Accoustic Music (1 penyanyi, gitar, drum, bass, SPD, Saxophone), Tiktok dance/tarian lainnya sebagai penghibur yg dituntun oleh WO, Game seru oleh MC untuk tamu"
+          ],
+          "notes": [
+            "Sudah include panitia teknis",
+            "Tinggal terima beres",
+            "Pengantin dan keluarga bisa fokus menikmati acara",
+            "Banyak pilihan venue",
+            "Bisa request menu catering",
+            "Harga diatas masih harga Nego"
+          ]
+        },
+        {
+          "id": "wo-gold",
+          "name": "Gold",
+          "type": "all_in_package",
+          "price_text": "Rp 85.000.000",
+          "price_min": 85000000,
+          "unit": "paket",
+          "capacity": "300 invitations / 600 guests",
+          "inclusions": [
+            "Akad/Pemberkatan: Make-up akad nikah, Melati segar, Baju akad pria, Baju akad perempuan, Mahkota/Siger, Nail & Henna Art",
+            "Resepsi: Retouch Make-up, Baju resepsi pria dan perempuan (2x ganti pakaian resepsi)",
+            "Documentation: Cetak Photo 10R sebanyak 4 lembar, 1 Photobook (40 pages 100 photos), pengambilan gambar seluruh rangkaian acara, All soft file photo via Flashdisk, & video cinematic",
+            "Catering 600 packs (5 main course): Nasi putih; Pilihan Ayam 600 packs (laos, kungpao, saos asam manis, mentega, kecap, rica-rica, kremes, singkawang, woku); Pilihan Daging 600 packs (Sambel goreng daging, bistik, lada hitam, cabe kering mentega, melby tabur wijen); Pilihan sup 600 packs (Kimlo, Tekwan, Asparagus, corn cream soup); Pilihan Sayur 600 packs (Aneka Mie, Tumisan); Air kemasan mineral + Syrup, Kerupuk, Puding & Buah Potong 600 packs",
+            "Decoration: Dekorasi resepsi standar gold, mini photobooth standart gold, jalan masuk pengantin standar gold+pergola, 2 kotak uang, 100 kursi/menyesuaikan venue, 10 meja bundar, Dekor Band, Dekor Penerima Tamu",
+            "Comfortable Venue: Gedung serbaguna/hotel terdekat dengan kediaman mempelai",
+            "Wedding Organizer: 6 org standby selama acara berjalan, termasuk 1 org untuk damping pengantin perempuan, 1 org pendamping pengantin pria",
+            "Proffessional MC: 1 org Master of Ceremony Professional yg akan memandu rapat akhir/geladi bersih, dan memandu awal hingga akhir hari acara",
+            "Souvenirs (free 300 pcs): Pilihan buah tangan : Tumblr, Pouch Canvas, Gelas Sablon Mini, Mini parfume, Parfume Mobil/Ruangan Gantung, Handsanitizer",
+            "Entertainment (Accoustic Band, etc): Accoustic Music (1 penyanyi, gitar, drum, bass, SPD, Saxophone), Tiktok dance/tarian lainnya sebagai penghibur yg dituntun oleh WO, Game seru oleh MC untuk tamu"
+          ],
+          "notes": [
+            "Sudah include panitia teknis",
+            "Tinggal terima beres",
+            "Pengantin dan keluarga bisa fokus menikmati acara",
+            "Banyak pilihan venue",
+            "Bisa request menu catering",
+            "Harga diatas masih harga Nego"
+          ]
+        },
+        {
+          "id": "wo-platinum",
+          "name": "Platinum",
+          "type": "all_in_package",
+          "price_text": "Rp 100.000.000",
+          "price_min": 100000000,
+          "unit": "paket",
+          "capacity": "400 invitations / 800 guests",
+          "inclusions": [
+            "Akad/Pemberkatan: Make-up akad nikah, Melati segar, Baju akad pria, Baju akad perempuan, Mahkota/Siger, Nail & Henna Art",
+            "Resepsi: Retouch Make-up, Baju resepsi pria dan perempuan (2x ganti pakaian resepsi), Free Baju besan Laki-Laki & Perempuan, Free Make-up Besan perempuan 2",
+            "Documentation: Cetak Photo 10R sebanyak 10 lembar, 1 Photobook (40 pages 100 photos), pengambilan gambar seluruh rangkaian acara, All soft file photo via Flashdisk, video cinematic & Prewed Indoor/Outdoor",
+            "Catering 800 packs (5 main course): Nasi putih; Pilihan Ayam 800 packs (laos, kungpao, saos asam manis, mentega, kecap, rica-rica, kremes, singkawang, woku); Pilihan Daging 800 packs (Sambel goreng daging, bistik, lada hitam, cabe kering mentega, melby tabur wijen); Pilihan sup 800 packs (Kimlo, Tekwan, Asparagus, corn cream soup); Pilihan Sayur 800 packs (Aneka Mie, Tumisan); Air kemasan mineral + Syrup, Kerupuk, Puding & Buah Potong 800 packs; Free 100 packs Soto Ayam, 100 packs Batagor",
+            "Decoration: Dekorasi resepsi Platinum, mini photobooth standart Platinum, jalan masuk pengantin standar Platinum+pergola, 2 kotak uang, 300 kursi/menyesuaikan venue, 10 meja bundar, Dekor Band, Dekor Penerima Tamu",
+            "Comfortable Venue: Gedung serbaguna/hotel terdekat dengan kediaman mempelai",
+            "Wedding Organizer: 8 org standby selama acara berjalan, termasuk 1 org untuk damping pengantin perempuan, 1 org pendamping pengantin pria",
+            "Proffessional MC: 1 org Master of Ceremony Professional yg akan memandu rapat akhir/geladi bersih, dan memandu awal hingga akhir hari acara",
+            "Free (Souvenirs 400 pcs, Hias Seserahan 6 set, Undangan Digital, Undangan Fisik): Pilihan buah tangan : Tumblr, Mini Mug, Pouch Canvas, Mini parfume, Parfume Mobil/Ruangan Gantung, Handsanitizer, Buku Tamu 2 pcs",
+            "Entertainment (Accoustic Band, etc): Accoustic Music (1 penyanyi, gitar, drum, bass, SPD, Saxophone), Tiktok dance/tarian lainnya sebagai penghibur yg dituntun oleh WO, Game seru oleh MC untuk tamu"
+          ],
+          "notes": [
+            "Sudah include panitia teknis",
+            "Tinggal terima beres",
+            "Pengantin dan keluarga bisa fokus menikmati acara",
+            "Banyak pilihan venue",
+            "Bisa request menu catering",
+            "Harga diatas masih harga Nego"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -22,6 +22,7 @@
     form.addEventListener("input", () => {
       plannerData = {
         scope: form.elements.scope?.value || "",
+        scopeId: form.elements.scope?.selectedOptions?.[0]?.getAttribute("data-id") || "",
         concept: getSelectedConcept(),
         budget: form.elements.budget?.value || "",
         guests: form.elements.guests?.value || "",
@@ -117,7 +118,7 @@
   function openBookingModal() {
     // Validasi planner minimal
     if (!plannerData.scope || !plannerData.guests) {
-      notify("Lengkapi bentuk pendampingan dan jumlah tamu di Wedding Planner terlebih dahulu.");
+      getNotify()("Lengkapi paket dan jumlah tamu di Wedding Planner terlebih dahulu.");
       return;
     }
 
@@ -130,6 +131,7 @@
         <p class="small">Lengkapi data di bawah untuk mengajukan permintaan booking. Data rencana dari Wedding Planner sudah terisi otomatis.</p>
         <form id="booking-form" class="form-panel form-grid">
           <input type="hidden" name="package" value="${escapeHtml(plannerData.scope)}">
+          <input type="hidden" name="packageId" value="${escapeHtml(plannerData.scopeId)}">
           <input type="hidden" name="concept" value="${escapeHtml(plannerData.concept)}">
           <input type="hidden" name="budget" value="${escapeHtml(plannerData.budget)}">
           <input type="hidden" name="eventDate" value="${escapeHtml(plannerData.date)}">
@@ -206,6 +208,7 @@
       whatsapp: form.elements.whatsapp.value.trim(),
       email: form.elements.email.value.trim(),
       package: form.elements.package.value,
+      packageId: form.elements.packageId.value,
       concept: form.elements.concept.value,
       eventDate: form.elements.eventDate.value,
       city: form.elements.city.value.trim(),

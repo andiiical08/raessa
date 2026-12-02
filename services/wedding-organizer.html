@@ -9,9 +9,11 @@
         content="Mulai susun kebutuhan pernikahan Anda bersama Wedding Planner Raessa. Catat konsep, ruang lingkup, kisaran anggaran, jumlah tamu, tanggal, dan lokasi sebagai bahan konsultasi.">
     <link rel="stylesheet" href="../assets/css/global.css">
     <link rel="stylesheet" href="../assets/css/features.css">
+    <link rel="stylesheet" href="../assets/css/catalog.css">
     <script defer src="../assets/js/config.js"></script>
     <script defer src="../assets/js/mock-api.js"></script>
     <script defer src="../assets/js/api.js"></script>
+    <script defer src="../assets/js/catalog.js"></script>
     <script defer src="../assets/js/booking.js"></script>
     <script defer src="../assets/js/main.js"></script>
     <link rel="icon" type="image/svg+xml" href="../favicon.svg">
@@ -57,50 +59,15 @@
                     alt="Meja perayaan dengan bunga putih sebagai inspirasi penataan pernikahan." fetchpriority="high">
             </div>
         </section>
-        <section class="section">
+        <section class="section" id="katalog" data-src="../assets/data/catalog.json">
             <div class="wrap">
-                <div class="section-head"><span class="eyebrow">Bentuk pendampingan</span>
-                    <h2>Temukan dukungan yang sesuai kebutuhan.</h2>
-                    <p class="lead">Setiap pasangan memulai dari titik yang berbeda. Pilihan berikut merupakan gambaran awal untuk membantu percakapan; ruang lingkup akhir dan ketersediaannya perlu disepakati bersama Raessa.</p>
+                <div class="section-head"><span class="eyebrow">Katalog layanan</span>
+                    <h2>Paket Raessa Wedding Organizer.</h2>
+                    <p class="lead">Pilih paket yang paling mendekati kebutuhan Anda, lalu lanjutkan ke Wedding Planner. Isi paket dan harga akhir dikonfirmasi bersama tim Raessa.</p>
                 </div>
-                <div class="scope-grid">
-                    <article class="scope-card"><span class="eyebrow">01 · Perencanaan menyeluruh</span>
-                        <h3>Full-Service Wedding</h3>
-                        <p>Gambaran pendampingan dari tahap perencanaan hingga koordinasi hari perayaan, sesuai ruang lingkup yang disepakati bersama.</p>
-                        <details>
-                            <summary>Hal yang dapat didiskusikan</summary>
-                            <p class="small">Pembicaraan dapat mencakup konsep, anggaran, pilihan lokasi, koordinasi vendor, jadwal persiapan, dan alur hari acara. Kebutuhan serta cakupan akhirnya perlu dikonfirmasi bersama Raessa.</p>
-                        </details>
-                        <p class="tag">Ketersediaan dibahas saat konsultasi</p>
-                    </article>
-                    <article class="scope-card"><span class="eyebrow">02 · Perencanaan sebagian</span>
-                        <h3>Partial Wedding Planning</h3>
-                        <p>Untuk pasangan yang telah memulai persiapan dan ingin membicarakan dukungan pada bagian tertentu yang masih diperlukan.</p>
-                        <details>
-                            <summary>Hal yang dapat didiskusikan</summary>
-                            <p class="small">Mulai dengan memetakan hal yang sudah Anda siapkan dan bagian yang masih membutuhkan perhatian. Ruang lingkup ditentukan berdasarkan kebutuhan serta kesepakatan bersama.</p>
-                        </details>
-                        <p class="tag">Ketersediaan dibahas saat konsultasi</p>
-                    </article>
-                    <article class="scope-card"><span class="eyebrow">03 · Koordinasi hari pernikahan</span>
-                        <h3>Wedding Day Coordination</h3>
-                        <p>Gambaran pendampingan yang berfokus pada alur acara, jadwal, dan koordinasi pihak terkait pada hari pernikahan.</p>
-                        <details>
-                            <summary>Hal yang dapat didiskusikan</summary>
-                            <p class="small">Waktu mulai koordinasi, durasi acara, kebutuhan kru, dan batas tanggung jawab perlu dibahas serta ditetapkan sebelum layanan disepakati.</p>
-                        </details>
-                        <p class="tag">Ketersediaan dibahas saat konsultasi</p>
-                    </article>
-                    <article class="scope-card"><span class="eyebrow">04 · Perencanaan sesuai kebutuhan</span>
-                        <h3>Custom Wedding Planning</h3>
-                        <p>Gambaran perencanaan yang dibicarakan berdasarkan prioritas, kebutuhan khusus, dan batasan setiap pasangan.</p>
-                        <details>
-                            <summary>Hal yang dapat didiskusikan</summary>
-                            <p class="small">Tuliskan kebutuhan khusus pada Wedding Planner sebagai bahan percakapan. Bentuk pendampingan dan ketersediaannya akan dibahas sesuai kebutuhan.</p>
-                        </details>
-                        <p class="tag">Ketersediaan dibahas saat konsultasi</p>
-                    </article>
-                </div>
+                <div class="cat-tabs" id="cat-tabs" role="tablist" aria-label="Kategori layanan"></div>
+                <div id="cat-panel" role="tabpanel" aria-live="polite"><p class="cat-empty">Memuat katalog...</p></div>
+                <aside class="cat-terms" aria-labelledby="cat-terms-t"><h3 id="cat-terms-t">Ketentuan &amp; catatan</h3><ul id="cat-terms"></ul></aside>
             </div>
         </section>
         <section class="section-tight muted-bg">
@@ -125,21 +92,18 @@
                 </div>
                 <div class="planner-layout">
                     <form class="form-panel form-grid" data-planner>
-                        <div class="field full"><label for="scope">Bentuk pendampingan yang ingin didiskusikan</label><select name="scope"
+                        <div class="field full"><label for="scope">Paket yang ingin didiskusikan</label><select name="scope"
                                 id="scope" required>
-                                <option value="">Pilih bentuk pendampingan</option>
-                                <option>Perencanaan Menyeluruh</option>
-                                <option>Perencanaan Sebagian</option>
-                                <option>Koordinasi Hari Pernikahan</option>
-                                <option>Perencanaan Sesuai Kebutuhan</option>
+                                <option value="">Pilih paket atau layanan</option>
+                                <option data-id="custom">Layanan satuan / sesuai kebutuhan</option>
                             </select></div>
                         <div class="field"><label for="budget">Kisaran anggaran (opsional)</label><select name="budget"
                                 id="budget">
                                 <option value="">Belum ditentukan</option>
-                                <option>Di bawah Rp100 juta</option>
-                                <option>Rp100–250 juta</option>
-                                <option>Rp250–500 juta</option>
-                                <option>Di atas Rp500 juta</option>
+                                <option>Di bawah Rp25 juta</option>
+                                <option>Rp25–55 juta</option>
+                                <option>Rp55–100 juta</option>
+                                <option>Di atas Rp100 juta</option>
                                 <option>Ingin mendiskusikannya terlebih dahulu</option>
                             </select><span class="small">Kisaran ini menjadi bahan diskusi awal, bukan jaminan bahwa seluruh kebutuhan tercakup dalam anggaran tersebut.</span></div>
                         <div class="field"><label for="guests">Perkiraan jumlah tamu</label><input id="guests" name="guests"

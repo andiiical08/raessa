@@ -9,122 +9,20 @@
         content="Masuk untuk melihat progres persiapan pernikahan Anda, detail tugas, dan timeline. Akses dengan nama, ID booking, dan PIN.">
     <link rel="stylesheet" href="../assets/css/global.css">
     <link rel="stylesheet" href="../assets/css/features.css">
+    <link rel="stylesheet" href="../assets/css/progress.css">
     <script defer src="../assets/js/config.js"></script>
     <script defer src="../assets/js/mock-api.js"></script>
     <script defer src="../assets/js/api.js"></script>
+    <script defer src="../assets/js/progress-view.js"></script>
     <script defer src="../assets/js/progress.js"></script>
     <script defer src="../assets/js/main.js"></script>
     <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
     <style>
-        /* Modern Dashboard Styles - 5 Sub Jobs */
+/* Modern Dashboard Styles - 5 Sub Jobs */
         .progress-dashboard {
             animation: fadeIn 0.5s ease-out;
         }
-
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(20px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-
-        .dashboard-header {
-            background: linear-gradient(135deg, var(--wine) 0%, var(--wine-dark, #5a1a2a) 100%);
-            color: var(--cream);
-            padding: 2rem 1.5rem;
-            border-radius: var(--radius-xl);
-            margin-bottom: 2rem;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .dashboard-header::before {
-            content: '';
-            position: absolute;
-            top: -50%;
-            right: -10%;
-            width: 200%;
-            height: 200%;
-            background: radial-gradient(circle, rgba(212, 175, 55, 0.15) 0%, transparent 70%);
-            pointer-events: none;
-        }
-
-        .dashboard-header-content {
-            position: relative;
-            z-index: 1;
-            display: flex;
-            justify-content: space-between;
-            align-items: flex-start;
-            flex-wrap: wrap;
-            gap: 1.5rem;
-        }
-
-        .client-badge {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            background: rgba(212, 175, 55, 0.2);
-            padding: 0.5rem 1rem;
-            border-radius: 50px;
-            font-size: 0.875rem;
-            font-weight: 600;
-            color: var(--champagne);
-            margin-bottom: 1rem;
-        }
-
-        .client-badge::before {
-            content: '👑';
-            font-size: 1rem;
-        }
-
-        .dashboard-title {
-            font-family: var(--serif);
-            font-size: clamp(1.75rem, 4vw, 2.5rem);
-            font-weight: 600;
-            margin: 0 0 0.5rem;
-            line-height: 1.2;
-        }
-
-        .dashboard-subtitle {
-            font-size: 1rem;
-            opacity: 0.9;
-            margin: 0;
-        }
-
-        .dashboard-meta {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 1.5rem;
-            margin-top: 1rem;
-        }
-
-        .meta-item {
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-            font-size: 0.875rem;
-        }
-
-        .meta-icon {
-            font-size: 1.25rem;
-        }
-
-        .logout-btn {
-            background: rgba(255, 255, 255, 0.15);
-            border: 1px solid rgba(255, 255, 255, 0.3);
-            color: var(--cream);
-            padding: 0.625rem 1.25rem;
-            border-radius: 8px;
-            font-weight: 500;
-            cursor: pointer;
-            transition: all 0.2s ease;
-            white-space: nowrap;
-        }
-
-        .logout-btn:hover {
-            background: rgba(255, 255, 255, 0.25);
-            transform: translateY(-1px);
-        }
-
-        /* Overall Progress Ring */
+/* Overall Progress Ring */
         .overall-progress-card {
             background: var(--surface);
             border: 1px solid var(--line);
@@ -133,375 +31,36 @@
             margin-bottom: 2rem;
             position: relative;
         }
-
-        .overall-progress-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: flex-start;
-            flex-wrap: wrap;
-            gap: 1.5rem;
-            margin-bottom: 1.5rem;
-        }
-
-        .progress-title-group h3 {
-            font-family: var(--serif);
-            color: var(--wine);
-            margin: 0 0 0.25rem;
-            font-size: 1.25rem;
-        }
-
-        .progress-title-group p {
-            margin: 0;
-            color: var(--muted);
-            font-size: 0.875rem;
-        }
-
-        .progress-ring-wrapper {
-            position: relative;
-            width: 140px;
-            height: 140px;
-            flex-shrink: 0;
-        }
-
-        .progress-ring-bg {
-            fill: none;
-            stroke: var(--line);
-            stroke-width: 8;
-        }
-
-        .progress-ring-fill {
-            fill: none;
-            stroke: url(#wine-gradient);
-            stroke-width: 8;
-            stroke-linecap: round;
-            transform: rotate(-90deg);
-            transform-origin: center;
-            transition: stroke-dashoffset 0.8s cubic-bezier(0.4, 0, 0.2, 1);
-        }
-
-        .progress-ring-text {
-            position: absolute;
-            top: 50%;
-            left: 50%;
-            transform: translate(-50%, -50%);
-            text-align: center;
-            pointer-events: none;
-        }
-
-        .progress-ring-pct {
-            font-size: 2.5rem;
-            font-weight: 700;
-            color: var(--wine);
-            line-height: 1;
-        }
-
-        .progress-ring-label {
-            font-size: 0.75rem;
-            color: var(--muted);
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-        }
-
-        .progress-status {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            padding: 0.5rem 1rem;
-            border-radius: 50px;
-            font-size: 0.875rem;
-            font-weight: 600;
-        }
-
-        .progress-status.on-track {
-            background: rgba(34, 197, 94, 0.15);
-            color: #16a34a;
-        }
-
-        .progress-status.attention {
-            background: rgba(234, 179, 8, 0.15);
-            color: #ca8a04;
-        }
-
-        .progress-status.delayed {
-            background: rgba(239, 68, 68, 0.15);
-            color: #dc2626;
-        }
-
-        /* Job Cards Grid */
+/* Job Cards Grid */
         .jobs-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
             gap: 1.5rem;
             margin-bottom: 2rem;
         }
-
-        .job-card {
-            background: var(--surface);
-            border: 1px solid var(--line);
-            border-radius: var(--radius-xl);
-            overflow: hidden;
-            transition: all 0.3s ease;
-        }
-
-        .job-card:hover {
-            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
-            transform: translateY(-2px);
-        }
-
-        .job-card-header {
-            padding: 1.25rem 1.5rem;
-            border-bottom: 1px solid var(--line);
-            display: flex;
-            justify-content: space-between;
-            align-items: flex-start;
-            gap: 1rem;
-            flex-wrap: wrap;
-        }
-
-        .job-card-title {
-            font-family: var(--serif);
-            color: var(--wine);
-            margin: 0;
-            font-size: 1.125rem;
-        }
-
-        .job-weight {
-            background: var(--wine);
-            color: var(--cream);
-            padding: 0.25rem 0.75rem;
-            border-radius: 50px;
-            font-size: 0.75rem;
-            font-weight: 600;
-            white-space: nowrap;
-        }
-
-        .job-progress-bar {
-            height: 6px;
-            background: var(--line);
-            border-radius: 3px;
-            overflow: hidden;
-            margin: 0 1.5rem 1rem;
-        }
-
-        .job-progress-fill {
-            height: 100%;
-            background: linear-gradient(90deg, var(--wine), var(--champagne));
-            border-radius: 3px;
-            transition: width 0.8s cubic-bezier(0.4, 0, 0.2, 1);
-        }
-
-        .job-progress-info {
-            display: flex;
-            justify-content: space-between;
-            padding: 0 1.5rem 1rem;
-            font-size: 0.875rem;
-            color: var(--muted);
-        }
-
-        .job-progress-pct {
-            font-weight: 700;
-            color: var(--wine);
-            font-size: 1rem;
-        }
-
-        .job-tasks {
-            padding: 0 1.5rem 1.5rem;
-        }
-
-        .task-item {
-            display: flex;
-            align-items: flex-start;
-            gap: 1rem;
-            padding: 1rem 0;
-            border-bottom: 1px solid var(--line);
-            transition: background 0.2s ease;
-        }
-
-        .task-item:last-child {
-            border-bottom: none;
-        }
-
-        .task-item:hover {
-            background: rgba(139, 28, 44, 0.03);
-            margin: 0 -1.5rem;
-            padding: 1rem 1.5rem;
-            border-radius: var(--radius);
-        }
-
-        .task-status-indicator {
-            width: 10px;
-            height: 10px;
-            border-radius: 50%;
-            flex-shrink: 0;
-            margin-top: 0.375rem;
-            position: relative;
-        }
-
-        .task-status-indicator.completed {
-            background: #22c55e;
-            box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.2);
-        }
-
-        .task-status-indicator.in-progress {
-            background: #f59e0b;
-            box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.2);
-            animation: pulse 2s infinite;
-        }
-
-        .task-status-indicator.pending {
-            background: var(--line);
-        }
-
-        @keyframes pulse {
-            0%, 100% { opacity: 1; }
-            50% { opacity: 0.5; }
-        }
-
-        .task-content {
-            flex: 1;
-            min-width: 0;
-        }
-
-        .task-title {
-            font-weight: 600;
-            color: var(--ink);
-            margin: 0 0 0.25rem;
-            font-size: 0.875rem;
-        }
-
-        .task-description {
-            font-size: 0.75rem;
-            color: var(--muted);
-            margin: 0 0 0.5rem;
-            line-height: 1.4;
-        }
-
-        .task-meta {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 1rem;
-            font-size: 0.7rem;
-            color: var(--muted);
-        }
-
-        .task-meta span {
-            display: flex;
-            align-items: center;
-            gap: 0.25rem;
-        }
-
-        .task-progress {
-            width: 60px;
-            height: 4px;
-            background: var(--line);
-            border-radius: 2px;
-            overflow: hidden;
-            flex-shrink: 0;
-        }
-
-        .task-progress-fill {
-            height: 100%;
-            background: linear-gradient(90deg, var(--wine), var(--champagne));
-            border-radius: 2px;
-        }
-
-        /* Empty state */
+/* Empty state */
         .empty-state {
             text-align: center;
             padding: 3rem;
             color: var(--muted);
         }
-
-        .empty-state-icon {
-            font-size: 3rem;
-            margin-bottom: 1rem;
-            opacity: 0.5;
-        }
-
-        /* Changelog */
+/* Changelog */
         .changelog-card {
             background: var(--surface);
             border: 1px solid var(--line);
             border-radius: var(--radius-xl);
             overflow: hidden;
         }
-
-        .changelog-header {
-            padding: 1.25rem 1.5rem;
-            border-bottom: 1px solid var(--line);
-        }
-
-        .changelog-header h3 {
-            font-family: var(--serif);
-            color: var(--wine);
-            margin: 0;
-            font-size: 1.125rem;
-        }
-
-        .changelog-list {
-            padding: 0;
-            margin: 0;
-            list-style: none;
-        }
-
-        .changelog-item {
-            padding: 1rem 1.5rem;
-            border-bottom: 1px solid var(--line);
-            display: flex;
-            gap: 1rem;
-            align-items: flex-start;
-        }
-
-        .changelog-item:last-child {
-            border-bottom: none;
-        }
-
-        .changelog-date {
-            font-size: 0.75rem;
-            color: var(--muted);
-            white-space: nowrap;
-            min-width: 80px;
-        }
-
-        .changelog-content {
-            flex: 1;
-        }
-
-        .changelog-content strong {
-            color: var(--ink);
-            font-size: 0.875rem;
-        }
-
-        .changelog-content p {
-            margin: 0.25rem 0 0;
-            font-size: 0.8rem;
-            color: var(--muted);
-        }
-
-        .changelog-badge {
-            padding: 0.125rem 0.5rem;
-            border-radius: 50px;
-            font-size: 0.625rem;
-            font-weight: 600;
-            text-transform: uppercase;
-        }
-
-        .changelog-badge.completed { background: rgba(34, 197, 94, 0.15); color: #16a34a; }
-        .changelog-badge.in-progress { background: rgba(245, 158, 11, 0.15); color: #ca8a04; }
-        .changelog-badge.pending { background: var(--line); color: var(--muted); }
-
-        /* Login form enhancements */
+/* Login form enhancements */
         .login-form-wrapper {
             max-width: 440px;
             margin: 0 auto;
         }
-
-        .login-header {
+.login-header {
             text-align: center;
             margin-bottom: 2rem;
         }
-
-        .login-header .icon {
+.login-header .icon {
             width: 80px;
             height: 80px;
             margin: 0 auto 1.5rem;
@@ -513,20 +72,17 @@
             font-size: 2rem;
             color: var(--cream);
         }
-
-        .login-header h2 {
+.login-header h2 {
             font-family: var(--serif);
             color: var(--wine);
             margin: 0 0 0.5rem;
             font-size: 1.75rem;
         }
-
-        .login-header p {
+.login-header p {
             color: var(--muted);
             margin: 0;
         }
-
-        .form-error {
+.form-error {
             background: rgba(239, 68, 68, 0.1);
             border: 1px solid rgba(239, 68, 68, 0.3);
             color: #dc2626;
@@ -539,33 +95,23 @@
             gap: 0.5rem;
             animation: shake 0.4s ease;
         }
-
-        @keyframes shake {
-            0%, 100% { transform: translateX(0); }
-            25% { transform: translateX(-4px); }
-            75% { transform: translateX(4px); }
-        }
-
-        .btn-primary {
+.btn-primary {
             width: 100%;
             padding: 1rem;
             font-size: 1rem;
             font-weight: 600;
         }
-
-        .login-footer {
+.login-footer {
             text-align: center;
             margin-top: 1.5rem;
             font-size: 0.875rem;
             color: var(--muted);
         }
-
-        .login-footer a {
+.login-footer a {
             color: var(--wine);
             font-weight: 500;
         }
-
-        /* Responsive */
+/* Responsive */
         @media (max-width: 640px) {
             .dashboard-header {
                 padding: 1.5rem;
@@ -609,14 +155,13 @@
                 padding: 0.75rem 1rem;
             }
         }
-
-        /* Print styles */
+/* Print styles */
         @media print {
             .dashboard-header::before { display: none; }
             .logout-btn { display: none; }
             .job-card { break-inside: avoid; page-break-inside: avoid; }
         }
-    </style>
+</style>
 </head>
 
 <body>
@@ -683,70 +228,34 @@
 
         <!-- Dashboard Screen (hidden initially) -->
         <section class="section" id="dashboard-screen" aria-labelledby="dashboard-title" style="display: none;">
-            <div class="wrap">
-                <div class="progress-dashboard">
-                    <!-- Header with Client Info -->
-                    <header class="dashboard-header" role="banner">
-                        <div class="dashboard-header-content">
-                            <div>
-                                <span class="client-badge" id="client-badge">Klien Terverifikasi</span>
-                                <h1 class="dashboard-title" id="dashboard-title">Progress Acara Anda</h1>
-                                <p class="dashboard-subtitle" id="client-info">Memuat data...</p>
-                                <div class="dashboard-meta" id="dashboard-meta"></div>
-                            </div>
-                            <button id="logout-btn" class="logout-btn" type="button">Keluar</button>
-                        </div>
-                    </header>
-
-                    <!-- Overall Progress Ring -->
-                    <div class="overall-progress-card" aria-labelledby="overall-progress-title">
-                        <svg class="progress-ring-bg-svg" style="display: none;">
-                            <defs>
-                                <linearGradient id="wine-gradient" x1="0%" y1="0%" x2="100%" y2="0%">
-                                    <stop offset="0%" stop-color="var(--wine)" />
-                                    <stop offset="100%" stop-color="var(--champagne)" />
-                                </linearGradient>
-                            </defs>
-                        </svg>
-                        <div class="overall-progress-header">
-                            <div class="progress-title-group">
-                                <h3 id="overall-progress-title">Progress Keseluruhan</h3>
-                                <p>Berat bobot tugas × status penyelesaian</p>
-                            </div>
-                            <div class="progress-ring-wrapper">
-                                <svg width="140" height="140" viewBox="0 0 140 140" role="img" aria-labelledby="progress-ring-title">
-                                    <title id="progress-ring-title">Progress keseluruhan 90 persen</title>
-                                    <circle class="progress-ring-bg" cx="70" cy="70" r="62" />
-                                    <circle class="progress-ring-fill" id="progress-ring-fill" cx="70" cy="70" r="62" stroke-dasharray="389.56" stroke-dashoffset="389.56" />
-                                </svg>
-                                <div class="progress-ring-text">
-                                    <div class="progress-ring-pct" id="overall-pct">0%</div>
-                                    <div class="progress-ring-label">Selesai</div>
-                                </div>
-                            </div>
-                        </div>
-                        <div style="display: flex; justify-content: center;">
-                            <span class="progress-status" id="overall-status">Menghitung...</span>
-                        </div>
+            <div class="wrap pd">
+                <header class="pd-hero">
+                    <div>
+                        <span class="pd-chip">Klien Terverifikasi</span>
+                        <h1 id="dashboard-title">Progress Acara Anda</h1>
+                        <p id="client-info"></p>
+                        <p class="pd-count" id="pd-count"></p>
+                        <button id="logout-btn" class="pd-out" type="button">Keluar</button>
                     </div>
-
-                    <!-- Jobs Progress Grid - 5 Sub Jobs -->
-                    <div class="jobs-grid" id="jobs-grid" role="list" aria-label="Daftar pekerjaan progress">
-                        <!-- Job cards rendered by JS -->
+                    <div class="pd-ring">
+                        <svg id="pd-svg" viewBox="0 0 120 120" role="img" aria-label="Progress keseluruhan"><circle class="bg" cx="60" cy="60" r="52"/><circle class="fg" id="pd-ring" cx="60" cy="60" r="52"/></svg>
+                        <b id="overall-pct">0%</b>
                     </div>
-
-                    <!-- Timeline / Change Log -->
-                    <article class="changelog-card" aria-labelledby="changelog-title">
-                        <header class="changelog-header">
-                            <h3 id="changelog-title">Riwayat Perubahan Terbaru</h3>
-                        </header>
-                        <ul class="changelog-list" id="changelog" role="feed">
-                            <li class="changelog-item">
-                                <time class="changelog-date" datetime="">Memuat riwayat...</time>
-                                <div class="changelog-content"></div>
-                            </li>
-                        </ul>
-                    </article>
+                </header>
+                <div class="pd-stats" id="pd-stats" aria-label="Ringkasan tugas"></div>
+                <div class="pd-layout">
+                    <div>
+                        <div class="pd-tabs" id="pd-tabs" role="tablist" aria-label="Kategori pekerjaan"></div>
+                        <div class="pd-tools">
+                            <input id="pd-q" type="search" placeholder="Cari tugas..." aria-label="Cari tugas">
+                            <button id="pd-reset" type="button" hidden>Reset</button>
+                        </div>
+                        <div id="pd-list" aria-live="polite"></div>
+                    </div>
+                    <aside class="pd-card pd-side" aria-labelledby="pd-act-t">
+                        <h2 id="pd-act-t">Aktivitas Terbaru</h2>
+                        <ol class="pd-act" id="pd-activity"></ol>
+                    </aside>
                 </div>
             </div>
         </section>
