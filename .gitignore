@@ -1,0 +1,14 @@
+# Claude Code (jangan di-commit)
+.claude/
+
+# Sistem operasi
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Backend Google Apps Script — TIDAK di-host di GitHub Pages, jangan di-expose
+backend-apps-script/
+
+# Log dan editor
+*.log
+*.code-workspace

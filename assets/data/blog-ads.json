@@ -1,0 +1,54 @@
+{
+  "label": "Iklan",
+  "ads": [
+    {
+      "id": "wo-konsultasi",
+      "active": true,
+      "slots": ["sidebar", "inline", "footer"],
+      "style": "wine",
+      "title": "Bingung mulai dari mana?",
+      "text": "Susun kebutuhan awal di Wedding Planner, lalu diskusikan bersama tim Raessa.",
+      "cta": "Susun Rencana",
+      "url": "services/wedding-organizer.html#planner",
+      "image": "assets/images/WeddingOrganizer.jpg",
+      "start": "",
+      "end": ""
+    },
+    {
+      "id": "katalog-paket",
+      "active": true,
+      "slots": ["sidebar", "inline", "footer"],
+      "style": "champagne",
+      "title": "Lihat paket Wedding Organizer",
+      "text": "Bronze sampai Platinum, plus layanan satuan. Pilih yang paling pas untuk acara Anda.",
+      "cta": "Buka Katalog",
+      "url": "services/wedding-organizer.html#katalog",
+      "image": "assets/images/Hero-Decoration.jpg",
+      "start": "",
+      "end": ""
+    },
+    {
+      "id": "makeup-busana",
+      "active": true,
+      "slots": ["sidebar", "inline"],
+      "style": "sage",
+      "title": "Makeup & busana pengantin",
+      "text": "Konsultasikan riasan dan busana bersama tim yang sama dengan perencana acara Anda.",
+      "cta": "Lihat Layanan",
+      "url": "services/makeup.html",
+      "image": "assets/images/Make-up.jpg",
+      "start": "",
+      "end": ""
+    },
+    {
+      "id": "progress-klien",
+      "active": true,
+      "slots": ["sidebar"],
+      "style": "outline",
+      "title": "Sudah jadi klien Raessa?",
+      "text": "Pantau progress persiapan acara Anda kapan saja.",
+      "cta": "Cek Progress",
+      "url": "pages/progress.html"
+    }
+  ]
+}

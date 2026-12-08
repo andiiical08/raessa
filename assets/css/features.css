@@ -1,0 +1,460 @@
+/* Gaya Fitur Baru Raessa Wedding Organizer */
+
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(41, 37, 37, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease;
+  padding: 1rem;
+}
+
+.popup-overlay.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+.popup-content {
+  background: var(--paper);
+  padding: 2rem;
+  width: 100%;
+  max-width: 480px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  position: relative;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.popup-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: var(--muted);
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius);
+  transition: background 0.2s;
+}
+
+.popup-close:hover {
+  background: var(--line);
+}
+
+.popup-content h3 {
+  font-family: var(--serif);
+  color: var(--wine);
+  margin-bottom: 0.5rem;
+  font-size: 1.5rem;
+}
+
+.popup-content .small {
+  margin-bottom: 1.5rem;
+  color: var(--muted);
+}
+
+.popup-content .form-grid {
+  gap: 1rem;
+}
+
+.popup-content .field.full {
+  grid-column: 1 / -1;
+}
+
+.popup-content .choice {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+.popup-content .choice input[type="checkbox"] {
+  margin-top: 0.25rem;
+  accent-color: var(--wine);
+}
+
+@media (max-width: 580px) {
+  .popup-content {
+    padding: 1.5rem;
+    margin: 1rem;
+  }
+}
+
+/* ============================================================
+   Booking Modal
+   ============================================================ */
+.booking-modal {
+  max-width: 560px;
+}
+
+.booking-modal .small {
+  margin-bottom: 1rem;
+}
+
+/* ============================================================
+   Availability Panel
+   ============================================================ */
+.availability-panel {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
+}
+
+.availability-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1rem;
+  padding: 1rem;
+  background: var(--ivory);
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+}
+
+.avail-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.avail-row span {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.avail-row strong {
+  font-size: 1.1rem;
+  color: var(--ink);
+}
+
+.availability-summary .notice strong {
+  color: #b5833b;
+}
+
+.availability-summary .form-error strong {
+  color: var(--wine);
+}
+
+.ongoing-section {
+  margin-top: 1rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--paper);
+}
+
+.ongoing-section summary {
+  padding: 0.75rem 1rem;
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--ink);
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ongoing-section summary::-webkit-details-marker {
+  display: none;
+}
+
+.ongoing-section summary::after {
+  content: "▼";
+  font-size: 0.7rem;
+  color: var(--muted);
+  transition: transform 0.2s;
+}
+
+.ongoing-section[open] summary::after {
+  transform: rotate(180deg);
+}
+
+.ongoing-list {
+  margin: 0;
+  padding: 0 1rem 1rem;
+  list-style: none;
+}
+
+.ongoing-list li {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.9rem;
+  color: var(--ink);
+}
+
+.ongoing-list li:last-child {
+  border-bottom: none;
+}
+
+/* ============================================================
+   Progress Dashboard - Modern Design
+   ============================================================ */
+
+/* Job Card */
+.job-card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.job-card:hover {
+  box-shadow: var(--shadow);
+  border-color: var(--champagne);
+}
+
+.job-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 1.25rem 1.25rem 0.75rem;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.job-title {
+  font-family: var(--serif);
+  color: var(--wine);
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.job-weight {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-top: 0.25rem;
+}
+
+.job-pct {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--wine);
+  white-space: nowrap;
+}
+
+.job-progress-bar {
+  height: 8px;
+  background: var(--line);
+  margin: 0 1.25rem 1rem;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.job-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--wine), var(--champagne));
+  border-radius: 4px;
+  transition: width 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.job-tasks {
+  padding: 0 1.25rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+/* Task Card */
+.task-card {
+  background: var(--ivory);
+  border: 1px solid var(--line);
+  border-radius: calc(var(--radius) - 1px);
+  padding: 1rem;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.task-card:hover {
+  border-color: var(--champagne);
+}
+
+.task-main {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.task-status {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  min-width: 80px;
+}
+
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.35rem 0.7rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.status-badge.status-completed {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.status-badge.status-inprogress {
+  background: #fff3e0;
+  color: #e65100;
+}
+
+.status-badge.status-pending {
+  background: #f5f5f5;
+  color: var(--muted);
+}
+
+.task-progress-mini {
+  width: 60px;
+  height: 4px;
+  background: var(--line);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.task-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--wine), var(--champagne));
+  border-radius: 2px;
+  transition: width 0.5s ease;
+}
+
+.task-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.task-title {
+  margin: 0 0 0.35rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.3;
+}
+
+.task-description {
+  margin: 0 0 0.5rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.task-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
+.task-pic,
+.task-schedule {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.task-time-info {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-top: 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.time-completed {
+  color: #2e7d32;
+}
+
+.time-inprogress {
+  color: #e65100;
+}
+
+.time-pending {
+  color: var(--muted);
+}
+
+/* Changelog */
+.changelog-list {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.changelog-item {
+  display: flex;
+  gap: 1rem;
+  padding: 0.75rem 1rem;
+  background: var(--ivory);
+  border: 1px solid var(--line);
+  border-radius: calc(var(--radius) - 1px);
+  font-size: 0.85rem;
+  align-items: flex-start;
+}
+
+.changelog-time {
+  color: var(--muted);
+  white-space: nowrap;
+  flex-shrink: 0;
+  font-size: 0.75rem;
+}
+
+.changelog-text {
+  color: var(--ink);
+  flex: 1;
+  line-height: 1.5;
+}
+
+/* Responsive adjustments */
+@media (max-width: 640px) {
+  .job-header {
+    padding: 1rem 1rem 0.5rem;
+  }
+
+  .job-tasks {
+    padding: 0 1rem 1rem;
+  }
+
+  .task-main {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .task-status {
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    min-width: auto;
+  }
+
+  .task-progress-mini {
+    width: 100px;
+  }
+
+  .changelog-item {
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+}

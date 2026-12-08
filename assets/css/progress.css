@@ -1,0 +1,472 @@
+/* Dashboard progress klien - mobile-first. Memakai variabel dari global.css */
+.pd {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px
+}
+
+.pd>*,
+.pd-layout>* {
+    min-width: 0
+}
+
+.pd :focus-visible {
+    outline: 2px solid var(--wine);
+    outline-offset: 2px
+}
+
+.pd-hero {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: center;
+    justify-content: space-between;
+    padding: 24px;
+    border-radius: 14px;
+    color: var(--ivory);
+    background: linear-gradient(135deg, var(--wine-deep), var(--wine));
+    box-shadow: var(--shadow)
+}
+
+.pd-hero h1 {
+    font: 600 clamp(1.7rem, 6vw, 2.5rem)/1.1 var(--serif);
+    margin: .45em 0 .25em
+}
+
+.pd-hero p {
+    margin: 0;
+    opacity: .88
+}
+
+.pd-chip {
+    display: inline-block;
+    font-size: .72rem;
+    letter-spacing: .09em;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border-radius: 99px;
+    background: rgba(255, 255, 255, .15)
+}
+
+.pd-hero .pd-count {
+    margin-top: 12px;
+    font-weight: 600;
+    color: var(--champagne);
+    opacity: 1
+}
+
+.pd-out {
+    margin-top: 16px;
+    min-height: 44px;
+    padding: 0 20px;
+    border: 1px solid rgba(255, 255, 255, .45);
+    background: transparent;
+    color: inherit;
+    border-radius: 99px;
+    font: inherit;
+    cursor: pointer;
+    transition: background .2s
+}
+
+.pd-out:hover {
+    background: rgba(255, 255, 255, .14)
+}
+
+.pd-ring {
+    position: relative;
+    width: 132px;
+    height: 132px;
+    flex: none
+}
+
+.pd-ring svg {
+    width: 100%;
+    height: 100%;
+    transform: rotate(-90deg)
+}
+
+.pd-ring circle {
+    fill: none;
+    stroke-width: 9
+}
+
+.pd-ring .bg {
+    stroke: rgba(255, 255, 255, .18)
+}
+
+.pd-ring .fg {
+    stroke: var(--champagne);
+    stroke-linecap: round;
+    stroke-dasharray: 326.7;
+    stroke-dashoffset: 326.7;
+    transition: stroke-dashoffset .9s ease
+}
+
+.pd-ring b {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-content: center;
+    text-align: center;
+    font: 600 1.9rem/1 var(--serif)
+}
+
+.pd-ring b span {
+    font: .7rem var(--sans);
+    opacity: .8;
+    margin-top: 2px
+}
+
+.pd-stats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px
+}
+
+.pd-stat {
+    text-align: left;
+    min-height: 44px;
+    padding: 14px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: var(--paper);
+    color: var(--ink);
+    font: inherit;
+    cursor: pointer;
+    transition: transform .15s, box-shadow .15s, border-color .15s
+}
+
+.pd-stat:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow)
+}
+
+.pd-stat[aria-pressed=true] {
+    border-color: var(--wine);
+    box-shadow: inset 0 0 0 1px var(--wine)
+}
+
+.pd-stat b {
+    display: block;
+    font: 600 1.9rem/1.1 var(--serif);
+    color: var(--wine)
+}
+
+.pd-stat small {
+    color: var(--muted)
+}
+
+.pd-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+    align-items: start
+}
+
+.pd-tabs {
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    padding: 2px 2px 10px;
+    scroll-snap-type: x proximity
+}
+
+.pd-tab {
+    flex: none;
+    scroll-snap-align: start;
+    min-height: 44px;
+    padding: 8px 16px;
+    border: 1px solid var(--line);
+    border-radius: 99px;
+    background: var(--paper);
+    color: var(--ink);
+    font: inherit;
+    cursor: pointer;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    transition: background .2s, color .2s
+}
+
+.pd-tab svg {
+    width: 18px;
+    height: 18px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round
+}
+
+.pd-tab em {
+    font-style: normal;
+    font-size: .8rem;
+    opacity: .75
+}
+
+.pd-tab[aria-selected=true] {
+    background: var(--wine);
+    border-color: var(--wine);
+    color: var(--ivory)
+}
+
+.pd-tools {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 6px
+}
+
+.pd-tools input {
+    flex: 1;
+    min-height: 44px;
+    padding: 0 14px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: var(--paper);
+    font: inherit;
+    color: var(--ink)
+}
+
+.pd-tools button {
+    min-height: 44px;
+    padding: 0 14px;
+    border: 0;
+    border-radius: 10px;
+    background: var(--sage);
+    color: var(--ink);
+    font: inherit;
+    cursor: pointer
+}
+
+.pd-grp {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 8px;
+    margin: 20px 0 6px
+}
+
+.pd-grp h3 {
+    font: 600 1.35rem var(--serif);
+    margin: 0;
+    color: var(--wine-deep)
+}
+
+.pd-grp small {
+    color: var(--muted)
+}
+
+.pd-bar {
+    height: 6px;
+    border-radius: 9px;
+    background: var(--line);
+    overflow: hidden;
+    margin-bottom: 10px
+}
+
+.pd-bar i {
+    display: block;
+    height: 100%;
+    border-radius: 9px;
+    background: linear-gradient(90deg, var(--wine), var(--champagne));
+    transition: width .8s ease
+}
+
+.st-done {
+    --st: #5f7d58;
+    --bg: var(--sage);
+    --fg: #37502f
+}
+
+.st-doing {
+    --st: #b8923f;
+    --bg: #f3e9d4;
+    --fg: #745519
+}
+
+.st-todo {
+    --st: #b9afa5;
+    --bg: #efe9e1;
+    --fg: #5b544d
+}
+
+.pd-task {
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--st);
+    border-radius: 10px;
+    background: var(--paper);
+    margin-bottom: 8px;
+    transition: box-shadow .2s
+}
+
+.pd-task:hover {
+    box-shadow: var(--shadow)
+}
+
+.pd-task summary {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    min-height: 56px;
+    padding: 10px 14px;
+    cursor: pointer;
+    list-style: none
+}
+
+.pd-task summary::-webkit-details-marker {
+    display: none
+}
+
+.pd-task summary::after {
+    content: "";
+    width: 8px;
+    height: 8px;
+    flex: none;
+    border: solid var(--muted);
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+    transition: transform .2s
+}
+
+.pd-task[open] summary::after {
+    transform: rotate(-135deg)
+}
+
+.pd-tt {
+    flex: 1;
+    font-weight: 500
+}
+
+.pd-pill {
+    flex: none;
+    font-size: .75rem;
+    padding: 3px 10px;
+    border-radius: 99px;
+    background: var(--bg);
+    color: var(--fg);
+    white-space: nowrap
+}
+
+.pd-body {
+    padding: 0 14px 14px;
+    color: var(--muted);
+    font-size: .95rem
+}
+
+.pd-body p {
+    margin: 0 0 8px
+}
+
+.pd-note {
+    padding: 8px 10px;
+    border-radius: 8px;
+    background: var(--ivory);
+    color: var(--ink)
+}
+
+.pd-steps {
+    display: flex;
+    gap: 6px;
+    list-style: none;
+    margin: 12px 0 8px;
+    padding: 0
+}
+
+.pd-steps li {
+    flex: 1;
+    font-size: .72rem;
+    text-align: center;
+    padding-top: 10px;
+    border-top: 3px solid var(--line)
+}
+
+.pd-steps li.on {
+    border-color: var(--st);
+    color: var(--fg);
+    font-weight: 600
+}
+
+.pd-card {
+    padding: 18px;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    background: var(--paper)
+}
+
+.pd-card h2 {
+    font: 600 1.3rem var(--serif);
+    margin: 0 0 12px;
+    color: var(--wine-deep)
+}
+
+.pd-act {
+    list-style: none;
+    margin: 0;
+    padding: 0 0 0 16px;
+    border-left: 2px solid var(--line)
+}
+
+.pd-act li {
+    position: relative;
+    padding: 0 0 14px;
+    font-size: .92rem
+}
+
+.pd-act li::before {
+    content: "";
+    position: absolute;
+    left: -22px;
+    top: 5px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--st);
+    border: 2px solid var(--paper)
+}
+
+.pd-act time {
+    display: block;
+    font-size: .75rem;
+    color: var(--muted)
+}
+
+.pd-empty {
+    padding: 32px 16px;
+    text-align: center;
+    color: var(--muted);
+    border: 1px dashed var(--line);
+    border-radius: 12px
+}
+
+@media(min-width:720px) {
+    .pd-stats {
+        grid-template-columns: repeat(4, 1fr)
+    }
+
+    .pd-hero {
+        padding: 32px
+    }
+
+    .pd-ring {
+        width: 156px;
+        height: 156px
+    }
+}
+
+@media(min-width:960px) {
+    .pd-layout {
+        grid-template-columns: minmax(0, 1fr) 320px
+    }
+
+    .pd-card.pd-side {
+        position: sticky;
+        top: 90px
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    .pd * {
+        transition: none !important;
+        animation: none !important
+    }
+}
